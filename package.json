@@ -1,0 +1,25 @@
+{
+  "name": "autoappler",
+  "version": "1.0.0",
+  "description": "LinkedIn auto-apply connection request automation",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "scrape-only": "ts-node src/index.ts --scrape-only",
+    "send-only": "ts-node src/index.ts --send-only"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.36.3",
+    "dotenv": "^16.4.5",
+    "mongodb": "^6.12.0",
+    "playwright": "^1.49.1",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}

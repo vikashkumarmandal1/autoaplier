@@ -1,0 +1,17 @@
+[
+  {
+    "companyName": "Stripe",
+    "jobTitle": "Senior Software Engineer",
+    "jobUrl": "https://stripe.com/jobs/listing/senior-software-engineer/12345"
+  },
+  {
+    "companyName": "Vercel",
+    "jobTitle": "Backend Engineer",
+    "jobUrl": "https://vercel.com/careers/backend-engineer"
+  },
+  {
+    "companyName": "Notion",
+    "jobTitle": "Full Stack Engineer",
+    "jobUrl": "https://www.notion.so/careers/full-stack-engineer"
+  }
+]
